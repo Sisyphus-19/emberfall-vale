@@ -16,3 +16,7 @@ Controls: WASD / arrows or click-to-move, Shift to run, `E` collect,
 Source layout: `game/src/world.js` (map, landmarks, route, scenery),
 `game/src/render.js` (terrain, landmarks, hero, HUD, minimap),
 `game/src/main.js` (game loop, movement, vehicle, quest, win state).
+
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/Sisyphus-19/emberfall-vale/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/Sisyphus-19/emberfall-vale/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
